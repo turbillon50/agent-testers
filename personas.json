@@ -452,5 +452,71 @@
       "theme": "light",
       "increase_contrast": true
     }
+  },
+  {
+    "id": "vor-sofia",
+    "platform": "web",
+    "profile": "Nutrióloga clínica en Guadalajara, 31 años, atiende pacientes todo el día y revisa la app en un iPhone chico entre consultas; poca paciencia con pantallas apretadas.",
+    "goal": "Abrir la app sin cuenta, pasar la bienvenida, dar de alta un paciente nuevo, hacerle una medición y ver su ficha y su informe.",
+    "locale": "es-MX",
+    "geo": [
+      20.6597,
+      -103.3496
+    ],
+    "device": {
+      "name": "iPhone SE, Safari (WebKit)",
+      "emulate": "iPhone SE",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "vor-andrea",
+    "platform": "web",
+    "profile": "Nutrióloga deportiva en Monterrey, 29 años, usa su Android en modo oscuro en el gimnasio, con una mano.",
+    "goal": "Revisar la agenda de hoy, abrir la ficha de un paciente, comparar grasa y músculo por segmento y ver la evolución.",
+    "locale": "es-MX",
+    "geo": [
+      25.6866,
+      -100.3161
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "vor-carmen",
+    "platform": "web",
+    "profile": "Nutrióloga con 25 años de consulta en la Ciudad de México, 57 años, le marean las animaciones y tiene activado reducir movimiento.",
+    "goal": "Leer con calma el consultorio, los parámetros de un paciente y el informe para imprimir; revisar que nada se mueva solo y que todo se lea bien.",
+    "locale": "es-MX",
+    "geo": [
+      19.4326,
+      -99.1332
+    ],
+    "device": {
+      "name": "iPhone 15 Pro Max, Safari (WebKit)",
+      "emulate": "iPhone 15 Pro Max",
+      "theme": "light",
+      "reduce_motion": true
+    }
+  },
+  {
+    "id": "vor-luis",
+    "platform": "web",
+    "profile": "Nutriólogo bariátrico en Puebla, 44 años, ve poco y usa contraste alto en su Android; toca lo primero que parece botón.",
+    "goal": "Medir a un paciente con la balanza, usar la cinta métrica y el dinamómetro, y llegar a Ajustes para cambiar el nombre de su consultorio.",
+    "locale": "es-MX",
+    "geo": [
+      19.0414,
+      -98.2063
+    ],
+    "device": {
+      "name": "Galaxy S24, Chrome (Chromium)",
+      "emulate": "Galaxy S24",
+      "theme": "light",
+      "increase_contrast": true
+    }
   }
 ]
