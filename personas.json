@@ -518,5 +518,70 @@
       "theme": "light",
       "increase_contrast": true
     }
+  },
+  {
+    "id": "mod-vale",
+    "platform": "web",
+    "profile": "Estudiante en la Ciudad de México, 22 años, impaciente; llegó por una liga de Instagram y cierra lo que no entiende en 30 segundos.",
+    "goal": "Entrar sin cuenta, entender en menos de un minuto para qué sirve la app y saber qué talla sería en adidas o Zara. Reportar en qué momento se habría salido y por qué. No crear cuenta, no enviar comentarios y no comprar nada.",
+    "locale": "es-MX",
+    "geo": [
+      19.4326,
+      -99.1332
+    ],
+    "device": {
+      "name": "iPhone 13, Safari (WebKit)",
+      "emulate": "iPhone 13",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "mod-lupita",
+    "platform": "web",
+    "profile": "Mamá en Guadalajara, 47 años, usa poco la tecnología y tiene un iPhone chico; le abruman las pantallas con muchas opciones.",
+    "goal": "Entrar sin cuenta, poner sus medidas a mano (pecho 98, cintura 82, cadera 106) y ver qué talla le toca. Contar cuántos pasos fueron y reportar cada palabra o pantalla que la confunda o le sobre. No crear cuenta, no enviar comentarios y no comprar nada.",
+    "locale": "es-MX",
+    "geo": [
+      20.6597,
+      -103.3496
+    ],
+    "device": {
+      "name": "iPhone SE, Safari (WebKit)",
+      "emulate": "iPhone SE",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "mod-dani",
+    "platform": "web",
+    "profile": "Compra ropa por internet cada semana en Monterrey, 29 años, usa Android con una mano y compara tiendas rápido.",
+    "goal": "Entrar sin cuenta, encontrar una prenda que le guste, ver su precio y salir a la tienda a verla. Reportar todo lo que estorbe o esté de más en el camino. No crear cuenta, no enviar comentarios y no comprar nada.",
+    "locale": "es-MX",
+    "geo": [
+      25.6866,
+      -100.3161
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "mod-caro",
+    "platform": "web",
+    "profile": "Oficinista en Mérida, 35 años, Android con contraste alto; quiere que alguien le diga qué ponerse sin pensar mucho.",
+    "goal": "Entrar sin cuenta, pedirle a Moda un look para una boda de día con una sola pregunta y decidir si volvería mañana. Reportar qué entendió, qué le sobró y qué la haría cerrar la app. No crear cuenta, no enviar comentarios y no comprar nada.",
+    "locale": "es-MX",
+    "geo": [
+      20.9674,
+      -89.5926
+    ],
+    "device": {
+      "name": "Galaxy S24, Chrome (Chromium)",
+      "emulate": "Galaxy S24",
+      "theme": "light",
+      "increase_contrast": true
+    }
   }
 ]
